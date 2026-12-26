@@ -1,10 +1,12 @@
 from fastapi import FastAPI
 from sqlalchemy import text
 
+from app.api.v1.router import router
 from app.core.errors import install_error_handlers
 from app.database.session import SessionLocal
 
 app = FastAPI(title="Equicate API", version="0.1.0")
+app.include_router(router, prefix="/api/v1")
 install_error_handlers(app)
 
 
