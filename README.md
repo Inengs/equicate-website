@@ -27,6 +27,7 @@ Phase 1 foundation for a parent-managed maths learning platform for Nigerian Pri
 4. Start the React app:
 
    ```sh
+   cd frontend
    npm ci
    npm run dev
    ```
@@ -41,6 +42,8 @@ uv run mypy backend/app
 uv run pytest
 uv run alembic downgrade base
 uv run alembic upgrade head
+cd frontend
+npm ci
 npm run typecheck
 npm run lint
 npm test -- --run

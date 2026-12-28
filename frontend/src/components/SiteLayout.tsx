@@ -15,7 +15,7 @@ export default function SiteLayout() {
       </header>
       <main id="main-content"><Outlet /></main>
       <footer className="site-footer">
-        <span>Learning grows one step at a time.</span>
+        <span>Equicate · Parent managed maths learning</span>
         <Link to="/settings">Account settings</Link>
       </footer>
     </div>

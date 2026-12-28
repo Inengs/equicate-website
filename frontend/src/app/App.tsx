@@ -10,19 +10,19 @@ function Landing() {
   return (
     <section className="landing page-wrap">
       <div className="hero-copy">
-        <p className="eyebrow">A thoughtful start to maths</p>
+        <p className="eyebrow">Parent managed learning</p>
         <h1>Small steps.<br /><span>Big understanding.</span></h1>
-        <p className="hero-lede">Equicate helps Primary 4–6 learners build confidence in maths, one clear idea at a time. Parents stay in control from the start.</p>
+        <p className="hero-lede">Equicate is a maths learning platform for Nigerian Primary 4–6 learners. Parents create learner spaces and stay in control of each account.</p>
         <div className="hero-actions">
           <Link className="button button-primary" to="/sign-up">Create a parent account <span aria-hidden="true">→</span></Link>
           <Link className="text-link" to="/sign-in">Already have an account?</Link>
         </div>
-        <div className="trust-line"><span className="trust-dot" /> Made for families learning in Nigeria</div>
+        <div className="trust-line"><span className="trust-dot" /> Built for parents and learners in Nigeria</div>
       </div>
       <div className="hero-art" aria-label="A colourful illustration of a maths notebook">
         <div className="sun-shape" />
         <div className="notebook"><div className="notebook-top"><span /> <span /> <span /></div><div className="math-symbol">+</div><div className="math-rule" /><div className="math-answer">3 <i>×</i> 4 <b>=</b> 12</div><div className="spark spark-one">✳</div><div className="spark spark-two">✦</div></div>
-        <div className="floating-note">Curiosity looks<br />good on you.</div>
+        <div className="floating-note">Learning,<br />with parents.</div>
       </div>
       <section className="landing-bottom" aria-label="How Equicate works">
         <article><span className="step-number">01</span><h2>Start with your family</h2><p>A parent sets up a learner profile and chooses their class.</p></article>
